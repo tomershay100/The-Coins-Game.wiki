@@ -9,4 +9,4 @@ run from commend-prompt or terminal using ant: https://ant.apache.org/ use the b
 
 
 download ant: https://ant.apache.org/
-* add ant/bin path and ant path to environment variables: system variables under "Path" (path should look like: D:\Program Files\apache-ant-1.10.7\bin), and add new system variable named "ANT_HOME" with path d:\Program Files\apache-ant-1.10.7.
+* add ant\bin path and ant path to environment variables: system variables under "Path" (path should look like: D:\Program Files\apache-ant-1.10.7\bin), and add new system variable named "ANT_HOME" with path d:\Program Files\apache-ant-1.10.7.
